@@ -25,7 +25,7 @@ A classic Poker game featuring an artificial intelligence opponent, developed sp
 
 This update reworks the bot's playing style, which required adjustments to both the core game logic and the trainer module. The bot didn't necessarily become stronger—it became different, offering a fresh gameplay experience. Additionally, a critical bug found in the `.bas` file of the first version has been fixed.
 
-Both versions are kept in this repository so you can try and compare them.
+
 
 
 
@@ -56,4 +56,4 @@ Both versions are kept in this repository so you can try and compare them.
 
 В этом обновлении переработан стиль игры бота, что потребовало внести изменения в логику самой игры и модуль тренера. Бот не стал сильнее — он стал играть иначе, предлагая новый опыт. Также в ходе работы была исправлена одна серьёзная ошибка в `.bas`-файле первой версии.
 
-В репозитории сохранены оба варианта игры, чтобы можно было сравнить поведение ботов.
+
