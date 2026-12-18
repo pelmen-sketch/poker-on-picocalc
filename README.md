@@ -21,7 +21,7 @@ A classic Poker game featuring an artificial intelligence opponent, developed sp
 > **Custom Shell Configuration:** 
 > By default, pressing `ESC` exits the game and launches my custom shell (`explorer`). If you use a different launcher or want to exit directly to the MMBasic prompt, open the source code, locate the `ESC` key exit handler block, and replace the `explorer` execution command with your own shell's filename (or simply use `END`).
 
-# Poker (Version 2 — Updated)
+# Poker (Version 4 — Updated)
 
 This update reworks the bot's playing style, which required adjustments to both the core game logic and the trainer module. The bot didn't necessarily become stronger—it became different, offering a fresh gameplay experience. Additionally, a critical bug found in the `.bas` file of the first version has been fixed.
 
@@ -52,7 +52,7 @@ This update reworks the bot's playing style, which required adjustments to both 
 > **Настройка для вашей оболочки:** 
 > По умолчанию нажатие `ESC` возвращает пользователя в мою программу-оболочку `explorer`. Если вы запускаете игру из стандартного меню или используете свой лаунчер, откройте код программы, найдите блок обработки выхода (по клавише `ESC`) и замените строку запуска `explorer` на путь к вашей оболочке (или просто на команду `END` для выхода в консоль MMBasic).
 
-# Покер (Версия 2 — доработанная)
+# Покер (Версия 4 — доработанная)
 
 В этом обновлении переработан стиль игры бота, что потребовало внести изменения в логику самой игры и модуль тренера. Бот не стал сильнее — он стал играть иначе, предлагая новый опыт. Также в ходе работы была исправлена одна серьёзная ошибка в `.bas`-файле первой версии.
 
