@@ -21,39 +21,12 @@ A classic Poker game featuring an artificial intelligence opponent, developed sp
 > **Custom Shell Configuration:** 
 > By default, pressing `ESC` exits the game and launches my custom shell (`explorer`). If you use a different launcher or want to exit directly to the MMBasic prompt, open the source code, locate the `ESC` key exit handler block, and replace the `explorer` execution command with your own shell's filename (or simply use `END`).
 
-# Poker (Version 4 — Updated)
-
-This update reworks the bot's playing style, which required adjustments to both the core game logic and the trainer module. The bot didn't necessarily become stronger—it became different, offering a fresh gameplay experience. Additionally, a critical bug found in the `.bas` file of the first version has been fixed.
-
-
+# Poker: Final Release
+After getting feedback from folks who actually know how to play poker (unlike myself), I updated both the training script and the main game file. Can't say I'm 100% happy with how it turned out, but I'm calling it done.
+If you downloaded the repo and gave it a spin on your machine — thanks for playing!
 
 
-
-# Poker AI для PicoCalc
-
-Классический покер с искусственным интеллектом, разработанный специально для портативного компьютера **PicoCalc**. В этой версии логика принятия решений компьютерным оппонентом реализована на базе небольшой встроенной нейросети.
-
-## Особенности
-* **Нейросетевой ИИ:** Решения о ставках, коллах и сбросе карт принимает нейросеть, адаптированная под ограниченные ресурсы микроконтроллера.
-* **Высокая производительность:** Используется директива `OPTION COMPILE` для максимального быстродействия и плавной отрисовки интерфейса на дисплее PicoCalc.
-* **Системная интеграция:** Удобный выход из игры напрямую в кастомную оболочку.
-
-## Системные требования и совместимость
-* **Устройство:** ClockworkPi PicoCalc
-* **Микроконтроллер:** Raspberry Pi RP2350 (Pico 2)
-* **Прошивка:** PicoMite 7.0 (MMBasic)
-
-> **Важное примечание по совместимости:** Проект разрабатывался и тестировался исключительно на базе микроконтроллера **RP2350**. У меня нет версии платы на **RP2040**, поэтому работоспособность игры и корректная работа `OPTION COMPILE` на старом чипе не гарантируются.
-
-## Управление и настройка выхода
-* **Игровой процесс:** Следуйте подсказкам на экране (используйте клавиатуру PicoCalc для выбора действий).
-* **Выход из игры:** Нажмите клавишу **`ESC`**.
-
-> **Настройка для вашей оболочки:** 
-> По умолчанию нажатие `ESC` возвращает пользователя в мою программу-оболочку `explorer`. Если вы запускаете игру из стандартного меню или используете свой лаунчер, откройте код программы, найдите блок обработки выхода (по клавише `ESC`) и замените строку запуска `explorer` на путь к вашей оболочке (или просто на команду `END` для выхода в консоль MMBasic).
-
-# Покер (Версия 4 — доработанная)
-
-В этом обновлении переработан стиль игры бота, что потребовало внести изменения в логику самой игры и модуль тренера. Бот не стал сильнее — он стал играть иначе, предлагая новый опыт. Также в ходе работы была исправлена одна серьёзная ошибка в `.bas`-файле первой версии.
-
+# Покер — финальная версия
+После общения с людьми, умеющими (в отличие от меня) играть в покер, я внес некоторые правки в файл тренировок и, соответственно, в файл самой игры. Не могу сказать, что полностью доволен результатом, но это финальный итог.
+Если вы скачали и запустили проект на своем устройстве — спасибо за игру!
 
