@@ -23,10 +23,10 @@ A classic Poker game featuring an artificial intelligence opponent, developed sp
 
 # Poker: Final Release
 After getting feedback from folks who actually know how to play poker (unlike myself), I updated both the training script and the main game file. Can't say I'm 100% happy with how it turned out, but I'm calling it done.
-If you downloaded the repo and gave it a spin on your machine — thanks for playing!
+If you downloaded the repo and gave it a spin on your machine — thanks for playing!!!
 
 
 # Покер — финальная версия
 После общения с людьми, умеющими (в отличие от меня) играть в покер, я внес некоторые правки в файл тренировок и, соответственно, в файл самой игры. Не могу сказать, что полностью доволен результатом, но это финальный итог.
-Если вы скачали и запустили проект на своем устройстве — спасибо за игру!
+Если вы скачали и запустили проект на своем устройстве — спасибо за игру!!!
 
